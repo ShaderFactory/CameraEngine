@@ -1,0 +1,20 @@
+{
+  "name": "com.shaderfactory.cameraengine",
+  "version": "0.1.0",
+  "displayName": "CameraEngine",
+  "description": "Camera Engine is an Unity package that offers camere functionality to build systems.",
+  "unity": "2019.1",
+  "unityRelease": "0b5",
+  "documentationUrl": "https://github.com/RodrigoCGGomes/QuietFallsDocumentation",
+  "keywords": [
+    "Shader Factory",
+    "Camera",
+    "Cinemachine",
+    "Engine"
+  ],
+  "author": {
+    "name": "Shader Factory",
+    "email": "contact@shaderfactory.com",
+    "url": "https://www.shaderfactory.com"
+  }
+}
